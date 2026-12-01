@@ -92,7 +92,7 @@ Images are hosted on Imgur (e.g., `https://i.imgur.com/XXXXX.png`). When referen
 
 ### Build, deploy and verify
 - Every push to `main` deploys to production: `.github/workflows/ci.yml` runs `mkdocs gh-deploy --force` to the `gh-pages` branch. Work on a branch and open a PR; never push directly to `main`.
-- CI does **not** read `requirements.txt`; it installs its own pinned versions on Python 3.9: `mkdocs-material==8.5.11`, `mkdocs-static-i18n==0.53`, `mkdocs-glightbox==0.3.1`, `mkdocs-material-extensions==1.1.1`. Keep `requirements.txt` and `ci.yml` in sync if you change either.
+- CI runs on `ubuntu-24.04` (pinned: `ubuntu-latest` is 26.04, which has no Python 3.9) and does **not** read `requirements.txt`; it installs its own pinned versions on Python 3.9: `mkdocs-material==8.5.11`, `mkdocs-static-i18n==0.53`, `mkdocs-glightbox==0.3.1`, `mkdocs-material-extensions==1.1.1`. Keep `requirements.txt` and `ci.yml` in sync if you change either.
 - Don't bump mkdocs-material to 9.x (e.g. the Dependabot PR) without also migrating the emoji config to `material.extensions.emoji` and upgrading mkdocs-static-i18n to 1.x — the current config breaks on 9.x. The Material `social` plugin was removed because it broke deploys on 8.5.11.
 - Before committing, build locally with the CI versions (`mkdocs build`) and read the warnings. The build is not `--strict`, so broken links are only warnings and would otherwise ship silently. The only expected warning is `could not find 'de' alternate ... charts.de.md` (see below).
 

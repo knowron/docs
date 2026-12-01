@@ -2,6 +2,10 @@
 
 This file logs every change made to the documentation by Claude Code. One entry per session or batch of related changes.
 
+## 2026-12-01 — Fix failed deploy (runner image)
+- `ci.yml`: pinned `runs-on: ubuntu-24.04`. `ubuntu-latest` moved to Ubuntu 26.04, which has no Python 3.9 build, so `setup-python` failed before building
+- `CLAUDE.md`: noted the runner pin
+
 ## 2026-12-01 — Fix broken links and build config warnings
 - Fixed broken internal links: Control Suite quick start (EN/DE) now points to `../Features/` for Documents, Tutorials and Expert Answers; `insights.de.md` Articles link; bare `linksharing` / `documents` / `tutorials` / `articles` targets in `search`, `documents` and `Articles/index` (EN/DE); `ai_powered_reports` logbook link (EN/DE, incl. stray space in DE)
 - Fixed German anchors that used English slugs (`#expertenantworten`, `#erste-schritte-mit-dem-maschinenlogbuch`)
