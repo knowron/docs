@@ -2,6 +2,10 @@
 
 This file logs every change made to the documentation by Claude Code. One entry per session or batch of related changes.
 
+## 2026-12-01 — Roles and Permissions: revised content
+- `Admin Documentation/Security and Access/roles_and_permissions.{en,de}.md`: replaced with revised product-team text: four default roles (Admin, Editor, Contributor, Viewer; External User and Free User removed), Parts Inventory and Search History rows, step-by-step setup for cross-product documentation, client space management via the Admin Panel, role changes via `Admin Panel` > `User Management`; dropped the per-workspace roles callout and Related pages section
+- German translation updated to match; table rows use the German page titles (Maschinenbestand, Ersatzteile); UI labels kept in English
+
 ## 2026-12-01 — Rewrite Roles and Permissions
 - `Admin Documentation/Security and Access/roles_and_permissions.{en,de}.md`: replaced the outdated page with new content from the product team: six default roles (adds External User and Free User), per-workspace roles, permission tables for content and administration, notes on drafts/internal documents/service reports, workspaces, cross-product documentation, client spaces, role details, customizing roles, and steps to change a user's role
 - Removed the old contact tip with a personal email address; contact links now go to support@knowron.com
