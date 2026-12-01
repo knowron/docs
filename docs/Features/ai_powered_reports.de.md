@@ -13,7 +13,7 @@ In Zukunft können Ihre Kollegen den Bericht direkt auf ihren Telefonen oder Lap
 
 ## Für Techniker
 
-- Scannen Sie den Computer, für den Sie einen Bericht einreichen möchten, und navigieren Sie zum Logbuch des Computers. [Lesen Sie dies für weitere Details](.. /logbook_na#how-to-get-started-with-the-machine-logbook).
+- Scannen Sie den Computer, für den Sie einen Bericht einreichen möchten, und navigieren Sie zum Logbuch des Computers. [Lesen Sie dies für weitere Details](logbook_na.md#erste-schritte-mit-dem-maschinenlogbuch).
 
 - Tippen Sie auf "Neuer Eintrag" und wählen Sie "Servicebericht" aus.
 

@@ -28,7 +28,7 @@ Die Ergebnisse Ihrer Abfrage werden nach Relevanz und dann nach Aktualität prio
      Die automatische Übersetzung wird durch das folgende Tag und Banner angezeigt:
      <p align="center"><img src="https://i.imgur.com/W6nVTdU.png" width="80%"></p>
 
-Die Ergebnisse einer Suchanfrage sind mit Tags versehen, die die Originalsprache des Inhalts sowie die Quelle der Antwort anzeigen: [Dokumente](documents), [Tutorials](tutorials) oder [Artikel](articles).
+Die Ergebnisse einer Suchanfrage sind mit Tags versehen, die die Originalsprache des Inhalts sowie die Quelle der Antwort anzeigen: [Dokumente](documents.md), [Tutorials](tutorials.md) oder [Artikel](./Articles/index.md).
 
 ## **Filter**
 

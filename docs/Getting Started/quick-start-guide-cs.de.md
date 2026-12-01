@@ -52,10 +52,10 @@ Unten finden Sie eine Beispiel-Interaktion für die Suche nach der Frage `Was is
 
 Wir können Ihnen Ergebnisse aus folgenden Ressourcen anzeigen:
 
-- [Dokumenten](documents.md)
-- [Tutorials](tutorials.md)
+- [Dokumenten](../Features/documents.md)
+- [Tutorials](../Features/tutorials.md)
 - [Artikeln](../Features/Articles/index.md)
-- [Expertenantworten](insights.md#expert-answers) 
+- [Expertenantworten](../Features/insights.md#expertenantworten) 
 
 In Zukunft werden wir Ihnen auch Ergebnisse aus dem Logbuch Ihrer Maschine und vielem mehr anzeigen können!
 

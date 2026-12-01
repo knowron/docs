@@ -2,6 +2,15 @@
 
 This file logs every change made to the documentation by Claude Code. One entry per session or batch of related changes.
 
+## 2026-12-01 — Fix broken links and build config warnings
+- Fixed broken internal links: Control Suite quick start (EN/DE) now points to `../Features/` for Documents, Tutorials and Expert Answers; `insights.de.md` Articles link; bare `linksharing` / `documents` / `tutorials` / `articles` targets in `search`, `documents` and `Articles/index` (EN/DE); `ai_powered_reports` logbook link (EN/DE, incl. stray space in DE)
+- Fixed German anchors that used English slugs (`#expertenantworten`, `#erste-schritte-mit-dem-maschinenlogbuch`)
+- `workspace_management.en.md`: removed the Related pages link to the deleted Product Access Groups page
+- `mkdocs.yml`: removed invalid `tags_extra_files` block from the tags plugin, the unused `theme.extra.alternate` block (the i18n plugin generates the language switcher; output unchanged), the duplicate `pymdownx.superfences` entry, the `.en.md` suffix on the Data Security nav entry, and the angle brackets in the `mailto:` social link
+- `ci.yml`: pinned `mkdocs-material-extensions==1.1.1` (matches `requirements.txt`) to stop the `materialx.emoji` deprecation warning
+- Build now has zero broken internal links or anchors; the only remaining warning is the known `charts.de.md` orphan
+- `CLAUDE.md`: brought up to date (repo layout, EN/DE only, public repo note, link-writing rules, build/deploy notes, current watch-outs) and committed
+
 ## 2026-10-22 — German terminology fixes
 - `docs/Features/agentic_workflows.de.md`: kept the English feature name ("Agentic Workflows" in the title, H1 and nav; "Ein Agentic Workflow" in the first sentence), replaced "Kolleginnen und Kollegen" with "Teammitgliedern" and "Fingertipp" with "Klick"
 - `docs/Features/logbook_na.de.md`: fixed the mistranslated H1 and nav label "Fahrtenbuch auf dem Handy" → "Logbuch auf dem Handy"

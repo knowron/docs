@@ -10,15 +10,6 @@ theme:
     accent: indigo
   logo: logo.png
   favicon: icon.png
-  extra:
-    alternate:
-      - name: English
-        link: /en/
-        lang: en
-      - name: Deutsch
-        link: /de/
-        lang: de
-
   features:
     - navigation.indexes
     - navigation.sections
@@ -26,16 +17,7 @@ theme:
 plugins:
   - search
   - glightbox
-  - tags:
-      tags_extra_files:
-        compatibility.md:
-          - compat 
-        web.md:
-          - html
-          - js
-          - css    
-        gtag:
-          - G-ZWQCQKMBGJ  
+  - tags
   - i18n:
       default_language: en
       languages:
@@ -44,7 +26,6 @@ plugins:
 markdown_extensions:
   - admonition
   - pymdownx.details
-  - pymdownx.superfences
   - attr_list
   - md_in_html
   - toc:
@@ -104,7 +85,7 @@ nav:
   - Admin:
       - Security and Access:
           - "Admin Documentation/Security and Access/roles_and_permissions.md"
-          - "Admin Documentation/Security and Access/data_security_and_privacy.en.md"
+          - "Admin Documentation/Security and Access/data_security_and_privacy.md"
       - "Admin Documentation/client_spaces.md"
 extra_css:
   - stylesheets/extra.css
@@ -131,7 +112,7 @@ extra:
           link: https://www.linkedin.com/company/knowron/
           name: Knowron on LinkedIn
         - icon: fontawesome/solid/envelope
-          link: mailto:<ask@knowron.com>
+          link: mailto:ask@knowron.com
   
   analytics:
       provider: google

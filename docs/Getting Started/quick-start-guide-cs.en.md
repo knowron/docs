@@ -52,10 +52,10 @@ Below is a sample search interaction for the question `what is 3d printing?`
 
 We can show you results from the following resources:
 
-- [Documents](documents.md)
-- [Tutorials](tutorials.md)
+- [Documents](../Features/documents.md)
+- [Tutorials](../Features/tutorials.md)
 - [Articles](../Features/Articles/index.md)
-- [Expert Answers](insights.md#expert-answers) 
+- [Expert Answers](../Features/insights.md#expert-answers) 
 
 In the future, we will also be able to show you results from your machine's logbook and much more!
 

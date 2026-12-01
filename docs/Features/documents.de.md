@@ -70,7 +70,7 @@ Diese Funktion entfernt das Dokument aus Ihrem System.
 
 ### 5. **Teilen**
 
-Diese Funktion erleichtert die Zusammenarbeit, indem Sie Dokumente einfach mit Ihren Kollegen teilen können. Für weitere Informationen zu den Berechtigungen besuchen Sie [Link Sharing](linksharing).
+Diese Funktion erleichtert die Zusammenarbeit, indem Sie Dokumente einfach mit Ihren Kollegen teilen können. Für weitere Informationen zu den Berechtigungen besuchen Sie [Link Sharing](linksharing.md).
 
 <p align="center"><img src="https://i.imgur.com/CesfqkI.png" width="80%"></p>
 

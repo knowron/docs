@@ -29,7 +29,7 @@ The results of your query are prioritized by relevancy and then recency. That is
       <p align="center"><img src="https://i.imgur.com/W6nVTdU.png" width="80%"></p>
 
 
-Results of a search query are marked with tags indicating the original language of the content, as well as from where was the answer extracted: [documents](documents),  [tutorials](tutorials) or [articles](articles).
+Results of a search query are marked with tags indicating the original language of the content, as well as from where was the answer extracted: [documents](documents.md), [tutorials](tutorials.md) or [articles](./Articles/index.md).
 
 ## **Filters**
 

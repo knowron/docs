@@ -38,11 +38,11 @@ In der Spalte `Nutzerfeedback` können Sie das vom Benutzer für jede Antwort ge
 
 ## **Feedback**
 
-Die Feedback-Funktion unterstützt Editoren dabei, auf das Nutzerfeedback zu reagieren und Expertenantworten für eine verbesserte Systemleistung beizutragen. Durch Auswahl von `Antwort bearbeiten` werden Benutzer zur [Expertenantworten](#expert-antworten)-Seite weitergeleitet, wo sie eine Antwort auf die Anfrage des Benutzers erstellen können.
+Die Feedback-Funktion unterstützt Editoren dabei, auf das Nutzerfeedback zu reagieren und Expertenantworten für eine verbesserte Systemleistung beizutragen. Durch Auswahl von `Antwort bearbeiten` werden Benutzer zur [Expertenantworten](#expertenantworten)-Seite weitergeleitet, wo sie eine Antwort auf die Anfrage des Benutzers erstellen können.
 
 <p align="center"><img src="https://i.imgur.com/IAJ3PDe.png" width="100%"></p>
 
-Die Bearbeitungsseite ermöglicht die Aufnahme von detaillierten Antworten und erleichtert auch das Anhängen relevanter Quellen wie [Artikel](articles.de.md), [Dokumente](documents.de.md) und [Tutorials](tutorials.de.md), um die Glaubwürdigkeit der Antwort zu erhöhen.
+Die Bearbeitungsseite ermöglicht die Aufnahme von detaillierten Antworten und erleichtert auch das Anhängen relevanter Quellen wie [Artikel](Articles/index.md), [Dokumente](documents.de.md) und [Tutorials](tutorials.de.md), um die Glaubwürdigkeit der Antwort zu erhöhen.
 
 Der `Status` gibt an, ob eine Antwort zum Nutzerfeedback hinzugefügt wurde.
 

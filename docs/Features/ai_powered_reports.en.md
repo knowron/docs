@@ -13,7 +13,7 @@ In the future, your colleagues will be able to take a look at the report directl
 
 ## For Technicians
 
-- Scan the machine you want to submit a report for and navigate to the machine’s logbook. [Read this for more details](../logbook_na#how-to-get-started-with-the-machine-logbook).
+- Scan the machine you want to submit a report for and navigate to the machine’s logbook. [Read this for more details](logbook_na.md#how-to-get-started-with-the-machine-logbook).
 
 - Tap on “New Entry” and select “Service Report”.
 
