@@ -2,6 +2,12 @@
 
 This file logs every change made to the documentation by Claude Code. One entry per session or batch of related changes.
 
+## 2026-12-01 — Rewrite Roles and Permissions
+- `Admin Documentation/Security and Access/roles_and_permissions.{en,de}.md`: replaced the outdated page with new content from the product team: six default roles (adds External User and Free User), per-workspace roles, permission tables for content and administration, notes on drafts/internal documents/service reports, workspaces, cross-product documentation, client spaces, role details, customizing roles, and steps to change a user's role
+- Removed the old contact tip with a personal email address; contact links now go to support@knowron.com
+- Replaced the old role-change GIF (old UI) with an `<!-- IMAGE -->` placeholder that keeps the old URL for reference
+- Full German translation; UI labels `Admin Panel` / `Users` kept as in English
+
 ## 2026-12-01 — Fix failed deploy (runner image)
 - `ci.yml`: pinned `runs-on: ubuntu-24.04`. `ubuntu-latest` moved to Ubuntu 26.04, which has no Python 3.9 build, so `setup-python` failed before building
 - `CLAUDE.md`: noted the runner pin
